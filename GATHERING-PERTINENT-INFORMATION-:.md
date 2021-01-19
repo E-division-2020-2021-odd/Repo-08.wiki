@@ -30,9 +30,12 @@ https://youtu.be/mmuZn4nZbuw
 
 ### Compents and sub components required for the project
 
-|Sl.no|components/sub-components|Mechanism|links|
-|-----|-------------------------|---------|-----|
-|1|Arduino UNO|The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for microcontroller.|https://www.google.com/search?rlz=1C1GCEA_enIN913IN913&biw=1366&bih=625&sxsrf=ALeKk00RQzZRFT5Osr1Ah3THZVhYD8OHEw%3A1611077110061&ei=9hUHYMacA4yE4t4Pr-q7sA4&q=aurdino+uno+working+principle&oq=aurdino+uno+working+principle&gs_lcp=CgZwc3ktYWIQAzIHCCMQsAMQJzIHCAAQRxCwAzIHCAAQRxCwAzIHCAAQRxCwAzIHCAAQRxCwAzIHCAAQRxCwAzIHCAAQRxCwAzIHCAAQRxCwAzIHCAAQRxCwA1AAWABgqZsDaAFwAngAgAEAiAEAkgEAmAEAqgEHZ3dzLXdpesgBCcABAQ&sclient=psy-ab&ved=0ahUKEwjG7-b2wajuAhUMgtgFHS_1DuYQ4dUDCA0&uact=5|
+|Sl.no|components/sub-components|      Mechanism        |links|
+|-----|-------------------------|-----------------------|-----|
+|1|Arduino UNO|The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for microcontroller.|https://www.researchgate.net/publication/286240293_The_working_principle_of_an_Arduino|
+|2|Servo motor|Servo motor works on the PWM ( Pulse Width Modulation ) principle, which means its angle of rotation is controlled by the duration of pulse applied to its control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears.|https://engineering.eckovation.com/servo-motor-types-working-principle-explained/#:~:text=Principle%20of%20working%20%3A,(potentiometer)%20and%20some%20gears.|
+|3|DC motor|A current-carrying conductor, when kept in a magnetic field, gains torque and develops a tendency to move. In short, when electric fields and magnetic fields interact a mechanical force arises. This is the principle on which the DC motors work.|https://byjus.com/physics/dc-motor/#:~:text=Working%20principle%20of%20DC%20motor,which%20the%20DC%20motors%20work.|
+
 
 
 
