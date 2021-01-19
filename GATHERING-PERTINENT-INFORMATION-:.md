@@ -9,8 +9,7 @@
 * It can work for long period of time continuosly.
 * It dispenses the diesired iteam by programming.
 
-# Esxisting solutions to the problem.
-![Screw dispensing machine](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.designtoolinc.com%2Fautomatic-fastener-presenting%2Fscrew_dispensers%2F&psig=AOvVaw0pVLqtlSXkImOnfBlNox-J&ust=1611161057872000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJCM1O-4qO4CFQAAAAAdAAAAABAK)
+## Esxisting solutions to the problem.
 
 Design Tool Inc. offers Automatic Feed Screw Dispensing systems for nuts, bolts, screws, and pins.  These systems are design to feed a predetermined number of fasteners into a collection bin assembly.  The exact count allows fastener accountability to eliminate waste and prevent extra fasteners from being accidently dropped into assemblies.  These systems also prevent extra fasteners from becoming a safety hazard to the end user in applications such as air bag assemblies in automobiles.  The systems use a vibratory bowl feeder and patented Design Tool Inc. single exit feed mechanisM to feed, count, and deliver the fasteners to the collection bin assembly. These systems utilize programmable logic controllers to operate the feed and blow mechanism.
 
@@ -21,5 +20,7 @@ Our standard manually operated systems offer the customer the option of changing
 Design Tool Inc. also offers automatically operated collection bin assemblies.  These assemblies open upon receiving a signal from the customer’s assembly controller, therefore releasing the fasteners into a location on the assembly line.  This feature can also be used to isolate the fasteners in the event of an incomplete count.  The collection bin assembly can be programmed to only open when certain conditions are met in the event of an incomplete count, totally eliminating the possibility of over or under counting the fasteners.
 The various levels of sophistication allow Design Tool Inc. to tailor a dispensing system to meet almost any customer need.  If a customer wishes to eliminate wasted fasteners, or needs fastener accountability for safety or quality concerns, our Automatic Dispensing systems can meet the requirements. 
 
-https://www.designtoolinc.com/automatic-fastener-presenting/screw_dispensers/
+# DIY PROJECT 
+![DIY PROJECT](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/DIY.jpg?raw=true)
+
 
