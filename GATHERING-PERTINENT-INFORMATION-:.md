@@ -10,7 +10,8 @@
 * It dispenses the diesired iteam by programming.
 
 ## Existing solutions to the problem.
-https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/AUTOMATIC%20DISPENSING%20SYSTEM.jpg?raw=true
+
+![](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/AUTOMATIC%20DISPENSING%20SYSTEM.jpg?raw=true)
 
 
 
