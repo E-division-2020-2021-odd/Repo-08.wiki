@@ -41,5 +41,5 @@ ans - yes it should have .
 ans - four hours .
 
 15 - what should be the colour of the dispencing machine ?
-ans - black .
+ans - it should be black .
 
