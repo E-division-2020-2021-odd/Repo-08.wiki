@@ -34,10 +34,10 @@ ans - yes it should be portable .
 12 - whether it should show the number of screws left in it in digital display ?
 ans - its okay if it does not show .
 
-13 - whether it should have alarm in it to alarm when the screws in container are about to finish ?
+13 - whether it should have user acknowledgement when the screws in container are about to finish ?
 ans - yes it should have .
 
-14 - what is the maximum numbeer of working hours of dispencing machine ?
+14 - what is the maximum number of working hours of dispencing machine ?
 ans - four hours .
 
 15 - what should be the colour of the dispencing machine ?
