@@ -26,7 +26,7 @@ ans - yes it is required .
 ans - at the maximum of four thousand .
 
 10 - what is the maximum weight of the machine ?
-ans - five kg .
+ans - 2 to 2.5 kg .
 
 11 - whether it should be portable or not ?
 ans - yes it should be portable .
