@@ -1,7 +1,8 @@
 1 -  What should be the size of the screw that should be dispensed ?
 ans -  25.4mm.
 
-2 - 
+2 -  How much money should be inserted in the machine to dispense one screw ?
+ans - 2 rs   
 
 3 - At what specified time a screw should be dispensed ?
 ans - 2sec.
