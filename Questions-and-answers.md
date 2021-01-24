@@ -23,7 +23,7 @@ ans - its okay if sound is there .
 ans - yes it is required .
 
 9 - what is the maximum budget of the project ?
-ans - at the maximum of four thousand .
+ans - at the maximum of Rs 4000 .
 
 10 - what is the maximum weight of the machine ?
 ans - 2 to 2.5 kg .
