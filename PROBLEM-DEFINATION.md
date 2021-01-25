@@ -3,4 +3,4 @@
 
 ## Item dispensing machine 
  
- ### Design a automatic screw dispensing machine which is able to depense the screw . The machine should be easily portable and user - friendly. The machine should  not exceed 2 cubic feet and should able to dispense same size of screws and budget to build it should not exceed 4000 rupees . It should have a user acknowledgement and it should display size of screw and it should dispense the screw into a dispensing container and should indicate the process composition. 
+ ### Design a screw dispensing machine which is able to do accurate and hygienic dispensing of screw process. The machine should be easily portable and user-friendly. The machine must not exceed the volume of 2 cubic feet and should be able to dispense 1 screw in 2 sec (each 25.4mm screw) and budget to build the machine should not exceed Rs 4000 and the maximum weight of the machine is 2 to 2.5 kg. The machine should be able to work for maximum of 4 hours and it should be able to alert the user when the screw in the container is above to finish. The machine should have digital display in that which shows the number of screw present in that. 
