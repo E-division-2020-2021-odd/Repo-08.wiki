@@ -48,4 +48,17 @@ Ans - yes it should have .
 Ans - 3 hours .
 
 
-
+|SL NO|Constraints|Functions|Objective|
+|-----|-----------|---------|---------|
+|1|25.4mm , 38.1mm & 50.8mm size of screw should be dispensed |It should store different size screw|
+|2| 2 rupee coin should be inserted to dispense one screw|It should indicate the machine on/off|
+|3|It should take 2sec to dispense one screw|It should collect the dispensed screw in dispensing container|
+|4|||It must store atlest 25 screws|
+|5|Size of the machine should be 1.5cubic feet|
+|6|||The machine should work on battery |
+|7|||It should have digital display|
+|8|The budget of the machine should not exceed 4000 rupees|
+|9|The weight of the machine should not exceed 2.5kg|
+|10|||It should be portable|
+|11|||It should have a user acknowledgement|
+|12|It should work for 3hrs|
