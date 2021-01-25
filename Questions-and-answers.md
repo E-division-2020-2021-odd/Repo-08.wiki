@@ -45,7 +45,7 @@ Ans - yes it should have .
 
 12 - what is the maximum number of working hours of dispencing machine ?
 
-Ans - four hours .
+Ans - 3 hours .
 
 
 
