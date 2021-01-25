@@ -50,10 +50,10 @@ Ans - 3 hours .
 
 |SL NO|Constraints|Functions|Objective|
 |-----|-----------|---------|---------|
-|1|25.4mm , 38.1mm & 50.8mm size of screw should be dispensed |It should store different size screw|
+|1|25.4mm , 38.1mm & 50.8mm size of screw should be dispensed |It should dispense the differnt size of screw|
 |2| 2 rupee coin should be inserted to dispense one screw|It should indicate the machine on/off|
 |3|It should take 2sec to dispense one screw|It should collect the dispensed screw in dispensing container|
-|4|||It must store atlest 25 screws|
+|4||store different size screw|It must store atlest 25 screws|
 |5|Size of the machine should be 1.5cubic feet|
 |6|||The machine should work on battery |
 |7|||It should have digital display|
