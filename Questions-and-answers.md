@@ -20,7 +20,7 @@ Ans - 2 cubic feet .
 
 6 - Do u need the power supply from the main switch or from battery?
 
-Ans - battery which is rechargeable.
+Ans - it should work on battery.
 
 
 7 - Do you need any digital display in it or not ?
