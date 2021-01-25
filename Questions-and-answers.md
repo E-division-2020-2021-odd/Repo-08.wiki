@@ -23,15 +23,15 @@ Ans - 2 cubic feet .
 Ans - battery which is rechargeable.
 
 
-9 - Do you need any digital display in it or not ?
+7 - Do you need any digital display in it or not ?
 
 Ans - yes it is required .
 
-910 - what is the maximum budget of the project ?
+8 - what is the maximum budget of the project ?
 
 Ans - at the maximum of Rs 4000 .
 
-10 - what is the maximum weight of the machine ?
+9 - what is the maximum weight of the machine ?
 
 Ans - 2 to 2.5 kg .
 
