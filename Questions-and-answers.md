@@ -16,7 +16,7 @@ Ans -  25 screws .
 
 5 - What should be the size of the machine ?
 
-Ans - 2 cubic feet .
+Ans - 1.5 cubic feet .
 
 6 - Do u need the power supply from the main switch or from battery?
 
