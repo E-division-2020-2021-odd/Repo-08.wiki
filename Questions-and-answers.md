@@ -50,15 +50,10 @@ Ans - 3 hours .
 
 |Constraints|Functions|Objective|
 |-----------|---------|---------|
-|25.4mm , 38.1mm & 50.8mm size of screw should be dispensed |It should dispense the differnt size of screw|
-| 2 rupee coin should be inserted to dispense one screw|It should indicate the machine on/off|
-|It should take 2sec to dispense one screw|It should collect the dispensed screw in dispensing container|
-||store different size screw|It must store atlest 25 screws|
-|Size of the machine should be 1.5cubic feet|
-|||The machine should work on battery |
-|||It should have digital display|
-|The budget of the machine should not exceed 4000 rupees|
+|25.4mm , 38.1mm & 50.8mm size of screw should be dispensed |It should dispense the differnt size of screw|It must store atlest 25 screws|
+| 2 rupee coin should be inserted to dispense one screw|It should indicate the machine on/off|The machine should work on battery |
+|It should take 2sec to dispense one screw|It should collect the dispensed screw in dispensing container|It should have digital display|
+|Size of the machine should be 1.5cubic feet|store different size screw|It should be portable|
+|The budget of the machine should not exceed 4000 rupees||It should have a user acknowledgement|
 |The weight of the machine should not exceed 2.5kg|
-|||It should be portable|
-|||It should have a user acknowledgement|
 |It should work for 3hrs|
