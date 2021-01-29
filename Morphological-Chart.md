@@ -1,3 +1,4 @@
 |SL NO|Functions|Mean1|Mean2|Mean3|Mean4|
 |-----|---------|-----|-----|-----|-----|
-|1|Sensing|
+|1|Indication|![](https://cdn.shopify.com/s/files/1/2226/6241/products/stack-light-com-indicator-light-indicator-lights-shielded-led-23248885612739_580x.jpg?v=1611249467)|![Grove speaker](https://robu.in/wp-content/uploads/2017/05/robu-3-7-314x252.jpg)|![stirovap on/off switch](https://norrissteam.co.uk/wp-content/uploads/2013/08/On-Off-Switch-450x360.jpg)|![](https://images-na.ssl-images-amazon.com/images/I/71zyCCfxdAL._AC_SY355_.jpg)|
+|2|Display|![](https://content.instructables.com/ORIG/FW3/8J4U/JR0YQITO/FW38J4UJR0YQITO.jpg?auto=webp)|![](https://www.kumulos.com/wp-content/uploads/2017/10/kumulos-push-1.jpg)|
