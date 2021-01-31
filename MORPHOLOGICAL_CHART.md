@@ -12,6 +12,6 @@
 ## Concept-1
 ![](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/cocept%201.jpg?raw=true)
 
-## Cocept-2
+## Concept-2
 
 ![](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/cocept%202.jpg?raw=true)
