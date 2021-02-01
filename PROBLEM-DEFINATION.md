@@ -13,7 +13,10 @@
 |9|what is the maximum weight of the machine ?| 2 to 2.5 kg .|
 |10| whether it should be portable or not ?| yes it should be portable |
 |11| whether it should have user acknowledgement when the screws in container are about to finish ?|yes it should have |.
-|12| what is the maximum number of working hours of dispencing machine ?|3 hours .\
+|12| what is the maximum number of working hours of dispencing machine ?|3 hours.|
+
+
+
 
 
 |Constraints|Functions|Objective|
