@@ -11,3 +11,4 @@
 # Concepts of screw dispensing machine :
 
 ## Concept-1
+![](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/c2.jpg?raw=true)
