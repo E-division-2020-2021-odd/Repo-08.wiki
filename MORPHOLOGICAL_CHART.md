@@ -18,6 +18,10 @@
 
 ![](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/c2.jpg?raw=true)
 
+![](https://github.com/E-division-2020-2021-odd/Repo-08/commit/382b8e38a5d6a6487cf99d340539498fdf5292b0)
+
+concept 3 
+
 # Weightage for standard objectives
 
 |OBJECTIVES|WEIGHTAGE|
