@@ -12,3 +12,28 @@
 
 ## Concept-1
 ![](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/c2.jpg?raw=true)
+
+# Weightage for standard objectives
+
+|OBJECTIVES|WEIGHTAGE|
+|----------|---------|
+|Safety||
+|Ease of use||
+|Portability||
+|Use of standard parts||
+|Cost||
+
+## PUGH Chart
+
+|objective|weightage|Concept 1|concept 2|concept 3|concept 4|
+|---------|---------|---------|---------|---------|---------|
+|safety|
+|Ease of use||||||
+|Portability||||||
+|Use of standard Parts||||||
+|Cost||||||
+|+score||||||
+|-score||||||
+|TOTAL||||||
+
+### The Best concept is 
