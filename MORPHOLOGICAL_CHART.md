@@ -28,11 +28,11 @@ concept 3
 
 |OBJECTIVES|WEIGHTAGE|
 |----------|---------|
-|Safety||
-|Ease of use||
-|Portability||
-|Use of standard parts||
-|Cost||
+|Safety|8|
+|Ease of use|7|
+|Portability|5|
+|Use of standard parts|5|
+|Cost|4|
 
 ## PUGH Chart
 
