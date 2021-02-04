@@ -22,6 +22,8 @@
 
 concept 3 
 
+![](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/c3.jpg?raw=true)
+
 # Weightage for standard objectives
 
 |OBJECTIVES|WEIGHTAGE|
