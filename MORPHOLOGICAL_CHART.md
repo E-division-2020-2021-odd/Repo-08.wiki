@@ -20,11 +20,11 @@
 
 ![](https://github.com/E-division-2020-2021-odd/Repo-08/commit/382b8e38a5d6a6487cf99d340539498fdf5292b0)
 
-concept 3 
+## concept 3 
 
 ![](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/c3.jpg?raw=true)
 
-Concept-4
+## Concept-4
 
 ![](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/c4.jpg?raw=true)
 
