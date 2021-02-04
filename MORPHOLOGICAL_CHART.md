@@ -43,8 +43,8 @@ concept 3
 |Portability|5|--|-|+|DATUM|
 |Use of standard Parts|5|++|+|+|DATUM|
 |Cost|4|-|+|-|DATUM|
-|+score||+18|+39|+25|DATUM|
-|-score||-21|-5|-4|DATUM|
-|TOTAL||-3|+34|+21|DATUM|
+|+score||+18|+39|+25|0|
+|-score||-21|-5|-4|0|
+|TOTAL||-3|+34|+21|0|
 
 ### The Best concept is Concept-2
