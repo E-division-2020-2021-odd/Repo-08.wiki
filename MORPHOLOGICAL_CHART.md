@@ -47,4 +47,4 @@ concept 3
 |-score||-21|-5|-4|0|
 |TOTAL||-3|+34|+21|0|
 
-### The Best concept is Concept-2
+### The Best concept is > Concept-2
