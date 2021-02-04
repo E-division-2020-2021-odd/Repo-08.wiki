@@ -39,12 +39,12 @@ concept 3
 |objective|weightage|Concept 1|concept 2|concept 3|concept 4|
 |---------|---------|---------|---------|---------|---------|
 |safety|
-|Ease of use||||||
-|Portability||||||
-|Use of standard Parts||||||
-|Cost||||||
-|+score||||||
-|-score||||||
-|TOTAL||||||
+|Ease of use|||||DATUM|
+|Portability|||||DATUM|
+|Use of standard Parts|||||DATUM|
+|Cost|||||DATUM|
+|+score|||||DATUM|
+|-score|||||DATUM|
+|TOTAL|||||DATUM|
 
 ### The Best concept is 
