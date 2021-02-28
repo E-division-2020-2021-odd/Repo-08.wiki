@@ -9,3 +9,6 @@
 # Circut Diagram
 ## LED light connection.
 ![](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/2-Blink-an-LED_LARGE.jpg?raw=true)
+
+## IR_Sensor connection
+![](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/IR%20WITH%20AURDINO.png?raw=true)
