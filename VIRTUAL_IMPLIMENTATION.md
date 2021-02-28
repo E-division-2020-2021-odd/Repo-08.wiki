@@ -12,3 +12,6 @@
 
 ## IR_Sensor connection
 ![](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/IR%20WITH%20AURDINO.png?raw=true)
+
+## Servo_motor connection
+![](https://github.com/E-division-2020-2021-odd/Repo-08/blob/main/Circuit-diagram-for-Controlling-Multiple-Servo-Motors-with-Arduino.png?raw=true)
